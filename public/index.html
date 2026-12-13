@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>gameDen | gameDen</title>
+<link href="https://fonts.googleapis.com/css2?family=Limelight&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="home"><aside id="sidebar"></aside><main>
+<h1>gameDen</h1>
+<div class="mission"><strong>Our mission:</strong> to build a community of people who love games, with more emphasis on crediting the creators than any other site. Every game here lists the people who made it, because great games are made by people.</div>
+<h2 id="gamesTitle">Games</h2><div class="grid" id="games"></div>
+<h2>Add a game</h2>
+<form class="box" id="addGame">
+  <label>Title *</label><input name="title" required>
+  <label>Creators / credits * (developers, artists, composers…)</label><input name="creators" required>
+  <label>Publisher</label><input name="publisher">
+  <label>Cover image URL</label><input name="cover_url" type="url">
+  <label>Description</label><textarea name="description" rows="2"></textarea>
+  <button>Add game</button> <span class="msg" id="addGameMsg"></span>
+</form>
+</main><script src="app.js"></script></body></html>

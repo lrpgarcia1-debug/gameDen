@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Login | gameDen</title>
+<link href="https://fonts.googleapis.com/css2?family=Limelight&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="login"><aside id="sidebar"></aside><main>
+<h1>Welcome</h1>
+<div class="auth">
+<form class="box" id="loginForm"><h2>Log in</h2>
+  <label>Username</label><input name="username" required autocomplete="username">
+  <label>Password</label><input name="password" type="password" required autocomplete="current-password">
+  <button>Log in</button></form>
+<form class="box" id="regForm"><h2>Create account</h2>
+  <label>Username (3-30 letters, numbers, _)</label><input name="username" required pattern="[A-Za-z0-9_]{3,30}" autocomplete="username">
+  <label>Password (8+ characters)</label><input name="password" type="password" required minlength="8" autocomplete="new-password">
+  <button>Sign up</button></form>
+</div><p class="msg" id="authMsg" role="alert"></p>
+</main><script src="app.js"></script></body></html>
